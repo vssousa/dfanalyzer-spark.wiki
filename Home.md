@@ -4,4 +4,6 @@ DfAnalyzer has no control of the application execution, it assumes that simulati
 
 Since DfAnalyzer is based on [ARMFUL website](https://hpcdb.github.io/armful/), a component-based architecture, it allows registering cartridges for raw data extraction and indexing. So, users can reuse these cartridges to minimize efforts of developing ad-hoc programs for scientific data capture. 
 
+For data extraction, we follow the [PrIMe methodology](https://eprints.soton.ac.uk/263062). Therefore, the decision supporting system (DSS) specialist define which attribute values should be extracted from the application code and, if it is necessary to use special methods for raw data extraction, these methods should be provided by him/her. In some cases, these raw data extraction solutions are already employed by the domain framework or they can be complemented with other solutions, such as [ArrayBridge](https://sdm.lbl.gov/~sbyna/research/papers/201804_ICDE2018-ArrayBridge.pdf).   
+
 As analytical capabilities, DfAnalyzer provides a graphical interface that users can analyze dataflow specifications stored in provenance database and a query interface for performing dataflow analysis.
